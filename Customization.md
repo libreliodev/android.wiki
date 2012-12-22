@@ -2,12 +2,11 @@
 General design guidelines are given on the [Android website](http://developer.android.com/design/style/iconography.html). 
 
 On Android, unlike on iOS, graphic files with different sizes should have the same name, but be located in different directories (see Supporting Multiple Screens in the Android documentation). We use the following directories:
-
-drawable-port: graphic elements for screens smaller than 960x720 px in portrait mode
-drawable-land: graphic elements for screens less that 960x720 px in landscape mode
-drawable-xlarge-port: elements for screens larger than 960x720 px in portrait mode
-drawable-xlarge-land: elements for screens larger than 960x720 px in landscape mode
-google-play: elements for google play
+* drawable-port: graphic elements for screens smaller than 960x720 px in portrait mode
+* drawable-land: graphic elements for screens less that 960x720 px in landscape mode
+* drawable-xlarge-port: elements for screens larger than 960x720 px in portrait mode
+* drawable-xlarge-land: elements for screens larger than 960x720 px in landscape mode
+* google-play: elements for google play
 
 ## Launcher Icon
 The app launcher icon needs be named ic_launcher.png and to be provided in 3 different sizes:
