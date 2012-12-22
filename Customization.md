@@ -9,20 +9,20 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 * drawable-xlarge-land: elements for screens larger than 960x720 px in landscape mode
 * google-play: elements for google play
 
-## Launcher Icon
+### Launcher Icon
 The app launcher icon needs be named ic_launcher.png and to be provided in 3 different sizes:
 * in directories drawable-port and drawable-land: 48x48 px
 * in directories drawable-xlarge-port and drawable-xlarge-land: 72x72 px
 * in directory google-play: 512x512 px
 
-## Splash screen
+### Splash screen
 The splash screen appears briefly when the app is launched. It needs to be named startup_background.png, and to be provided in 4 versions:
 * in directory drawable-port: 480x800px
 * in directory drawable-land:  800x480 px
 * in directory drawable-xlarge-port: 720x1280px
 * in directory drawable-xlarge-land: 1280x720px
 
-## Grid background
+### Grid background
 The  grid background needs to be named magazines_background.png and to be provided in 4 versions:
 * in directory drawable-port: 480x800px
 * in directory drawable-land:  800x480 px
