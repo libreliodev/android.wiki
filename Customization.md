@@ -33,7 +33,7 @@ The  grid background needs to be named magazines_background.png and to be provid
 ### 1- Replace the following elements:
 *  assets directory
 *  in res directory, all subdirectories ending with -port or -land
-*  in res/values directory, application_.xml (unless it can be merged with AndroidManifest.xml?)
+*  in res/values directory, application_.xml
 
 ### 2- Rename the package in Eclipse:
 As explained on [Stack Overflow](http://stackoverflow.com/questions/3697899/package-renaming-in-eclipse-android-project), press F2 on package name. 
