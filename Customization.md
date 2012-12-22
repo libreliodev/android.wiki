@@ -11,7 +11,7 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 
 ### Launcher Icon
 The app launcher icon needs be named ic_launcher.png and to be provided in 3 different sizes:
-* in directories drawable-port and drawable-land: [48x48px](blob/master/res/drawable-land/ic_launcher.png)
+* in directories drawable-port and drawable-land: [48x48px](/res/drawable-land/ic_launcher.png)
 * in directories drawable-xlarge-port and drawable-xlarge-land: 72x72px
 * in directory google-play: 512x512px
 
