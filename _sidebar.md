@@ -1,3 +1,3 @@
-[Customization](How to customize your app?)
+[How to customize your app?](Customization)
 
-[Declaration](How to declare your app and contents?)
+[How to declare your app and contents?](Declaration)
