@@ -1,2 +1,2 @@
-(Customization)
-(Declaration)
+[Customization]
+[Declaration]
