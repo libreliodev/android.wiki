@@ -1,5 +1,6 @@
-In order to create new apps for new magazines, you need to
+# Preparing the assets for customization
 
+# Updating the app in Eclipse
 1- Replace the following elements:
 *  assets directory
 *  in res directory, all subdirectories ending with -port or -land
@@ -7,6 +8,7 @@ In order to create new apps for new magazines, you need to
 
 2- Rename the package in Eclipse:
 As explained on [Stack Overflow](http://stackoverflow.com/questions/3697899/package-renaming-in-eclipse-android-project), press F2 on package name. 
+![RenamePackage](RenamePackage.PNG)
 
 
 3- Update AndroidManifest.xml:
