@@ -11,9 +11,9 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 
 ### Launcher Icon
 The app launcher icon needs be named ic_launcher.png and to be provided in 3 different sizes:
-* in directories drawable-port and drawable-land: 48x48 px
-* in directories drawable-xlarge-port and drawable-xlarge-land: 72x72 px
-* in directory google-play: 512x512 px
+* in directories drawable-port and drawable-land: [48x48px](res/drawable-land/ic_launcher.png)
+* in directories drawable-xlarge-port and drawable-xlarge-land: 72x72px
+* in directory google-play: 512x512px
 
 ### Splash screen
 The splash screen appears briefly when the app is launched. It needs to be named startup_background.png, and to be provided in 4 versions:
