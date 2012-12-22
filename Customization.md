@@ -1,4 +1,4 @@
-
+-
 # Preparing the assets for customization
 General design guidelines are given on the [Android website](http://developer.android.com/design/style/iconography.html). 
 
