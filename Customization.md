@@ -10,9 +10,11 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 * google-play: elements for google play
 
 ### Launcher Icon
-The app launcher icon needs be named ic_launcher.png and to be provided in 3 different sizes:
-* in directories drawable-port and drawable-land: 48x48px. [Exemple](https://github.com/Librelio/android/blob/master/res/drawable-land/ic_launcher.png)
-* in directories drawable-xlarge-port and drawable-xlarge-land: 72x72px
+The app launcher icon needs be named ic_launcher.png and to be provided in 5 different sizes:
+* drawable-mdpi - 48 x 48px
+* drawable-hdpi - 72 x 72px
+* drawable-xhdpi - 96 x 96px
+* drawable-xxhdpi - 144 x 144px
 * in directory google-play: 512x512px
 
 ### Splash screen
