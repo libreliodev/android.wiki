@@ -9,7 +9,6 @@
     * [HTML Module](https://github.com/libreliodev/android/wiki/HTML-Module)
     * [PDF Module](https://github.com/libreliodev/android/wiki/PDF-Module)
     * [In App Module](https://github.com/libreliodev/android/wiki/In-App-Module)
-    * [Map Module](https://github.com/libreliodev/android/wiki/Map-Module)
 * [Upload](https://github.com/libreliodev/android/wiki/Upload)
 * [Interstitial](https://github.com/libreliodev/android/wiki/Interstitial)
 * [Tracking](https://github.com/libreliodev/android/wiki/Tracking)
