@@ -15,3 +15,7 @@ If you have chosen one of Librelio's [paid plans](http://www.librelio.com/pricin
 
 Librelio's [paid plans](http://www.librelio.com/pricing) give you the choice to either make your contents available for free, or sell paid publications using the "in app purchase" feature available on the 3 mobile platforms.
 
+### 3- Manage your audience
+#### Tracking
+You can track your app(s) using Google Analytics by default. You just need to enter your [GA tracking code](https://github.com/libreliodev/android/wiki/Tracking) when building the app initially. You can also choose alternative tracking methods if needed.
+
