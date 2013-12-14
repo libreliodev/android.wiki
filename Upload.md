@@ -13,9 +13,9 @@ There should be directory for each publication. Inside this directory, a specifi
 ### PDF files
 
 Inside each directory, there should be one or 2 pdf files with the same name as the directory, plus a suffix, for example:
-
-   montagne_363.pdf (free sample)
-   montagne_363_.pdf (the final underscore before .pdf means that this is a paid issue)
+    
+    montagne_363.pdf (free sample)
+    montagne_363_.pdf (the final underscore before .pdf means that this is a paid issue)
 
 If an issue is free, do not put the final underscore, and put only one pdf, for example:
 
