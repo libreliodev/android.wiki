@@ -1,6 +1,7 @@
 * [Home](https://github.com/libreliodev/android/wiki)
 * [Enrollment](https://github.com/libreliodev/android/wiki/Enrollment)
 * [Customization](https://github.com/libreliodev/android/wiki/Customization)
+* [Building](https://github.com/libreliodev/android/wiki/Building)
 * [Submission](https://github.com/libreliodev/android/wiki/Submission)
 * [Enhancement](https://github.com/libreliodev/android/wiki/Enhancement)
     * [Video Module](https://github.com/libreliodev/android/wiki/Video-Module)
