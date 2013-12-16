@@ -1,11 +1,13 @@
 ## How it works
 
-### 1- Build your branded apps
+### 1- Build your branded app
 The Librelio platform provides a simple solution to publish your app on the App Store (iOS), Google Play (Android), and Windows Store (Windows 8). In order to do so, what you need to do first is to build your branded app.
 
 Librelio offers an [open source client app](https://github.com/libreliodev/)</a> on each of the main mobile platforms, which you can use as a starting point. You can either choose a simple [graphic customization](https://github.com/libreliodev/android/wiki/Customization), or hire a developer to make a more advanced customization, and add extra features. 
 
-Once your app is ready, you will need to [submit it](https://github.com/libreliodev/android/wiki/Submission)</a> to the stores, and wait for approval.
+Once your app has been [built](https://github.com/libreliodev/android/wiki/Build) , you will need to [submit it](https://github.com/libreliodev/android/wiki/Submission)</a> to the stores, and wait for approval. 
+
+If you need assistance for this phase, you can optionally choose one of Librelio's [paid plans](http://www.librelio.com/pricing). 
 
 ### 2- Manage your contents
 
@@ -18,4 +20,3 @@ Librelio's [paid plans](http://www.librelio.com/pricing) give you the choice to 
 ### 3- Manage your audience
 #### Tracking
 You can track your app(s) using Google Analytics by default. You just need to enter your [GA tracking code](https://github.com/libreliodev/android/wiki/Tracking) when building the app initially. You can also choose alternative tracking methods if needed.
-
