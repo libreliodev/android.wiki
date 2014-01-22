@@ -12,8 +12,14 @@ There should be directory for each publication. Inside this directory, a specifi
 
 ### PDF files
 
+Before uploading pdf files, it is recommended to optimize them. Here are some guidelines that will ensure proper rendering:
+* color space: RGB
+* pdf version: 1.6
+* image resolution: 150 dpi
+
+
 Inside each directory, there should be one or 2 pdf files with the same name as the directory, plus a suffix, for example:
-    
+
     montagne_363.pdf (free sample)
     montagne_363_.pdf (the final underscore before .pdf means that this is a paid issue)
 
@@ -49,8 +55,15 @@ The following elements need to be entered for each new issue:
 
 ### Declaration
 
-In [Google Play](https://play.google.com/apps/publish), after selecting an app and loading the .apk , select "In-app Products" on the left of the screen. Click on "+ Add new product", and select "Managed product". The Product ID has to be the same as the name of your pdf file, without the final underscore, and in lowercase. 
+In [iTunes Connect](https://itunesconnect.apple.com/), enter a new "Consumable" in App purchase .
 
-For example, if your pdf file is called MyMagazine234_.pdf, the Product ID should be:
+The product id should be entered under the form:
 
-    mymagazine234 
+    com.[Company].[App].[Issue] 
+    
+for example 
+
+    com.niveales.grandsreportages.grandsreportages_352
+
+
+ 
