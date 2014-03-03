@@ -10,4 +10,4 @@ As explained on [Stack Overflow](http://stackoverflow.com/questions/3697899/pack
 
 
 #### 3- Update AndroidManifest.xml:
-Enter the new package name.
+Replace com.niveales.wind by your package name.
