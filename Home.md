@@ -16,7 +16,7 @@ Here are some examples of apps powered by Librelio:
 ### 1- Build your branded app
 What you need to do first is to build your branded app.
 
-Librelio offers an [open source client app](https://github.com/libreliodev/)</a> on Android and Windows 8. You can either choose a simple [graphic customization](https://github.com/libreliodev/android/wiki/Customization), or hire a developer to make a more advanced customization, and add extra features. 
+Librelio offers an open source client app on [iOS](https://github.com/libreliodev/iOS) Android and [Windows 8](https://github.com/libreliodev/windows8). You can either choose a simple [graphic customization](https://github.com/libreliodev/android/wiki/Customization), or hire a developer to make a more advanced customization, and add extra features. 
 
 Once your app has been [built](https://github.com/libreliodev/android/wiki/Build) , you will need to [submit it](https://github.com/libreliodev/android/wiki/Submission)</a> to the stores, and wait for approval. 
 
