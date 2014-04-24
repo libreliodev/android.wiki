@@ -34,11 +34,10 @@ All assets for a given issue need to be uploaded at the root level of the issue 
 
 ### Covers
 
-The cover of the issue needs to be uploaded inside the issue directory, with the same name as the directory, and a prefix, in 2 versions
+The cover of the issue needs to be uploaded inside the issue directory, with the same name as the directory
 
     [magazine name].png (for example montagne_363.png): 300 px height
-    [magazine name]_newsstand.png (for example montagne_363_newsstand.png): 1024 px height
- 
+
 
 ### Plist
 
