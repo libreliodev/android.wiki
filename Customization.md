@@ -30,7 +30,7 @@ The splash screen appears briefly when the app is launched. It needs to be named
 * in directory drawable-xlarge-land: 1280x752px
 
 #### Grid background
-The  grid background needs to be named magazines_background.png and to be provided in 4 versions:
+The  grid background needs to be named magazines_background.png and to be provided in 8 versions:
 * in directory drawable-port: 320x480px
 * in directory drawable-land: 480x320px
 * in directory drawable-normal-port: 480x800px
@@ -40,3 +40,4 @@ The  grid background needs to be named magazines_background.png and to be provid
 * in directory drawable-xlarge-port: 800x1232px
 * in directory drawable-xlarge-land: 1280x752px
 
+It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
