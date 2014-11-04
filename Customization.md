@@ -21,7 +21,7 @@ The app launcher icon needs be named ic_launcher.png and to be provided in 5 dif
 * in directory google-play: 512x512px
 
 #### Splash screen
-The splash screen appears briefly when the app is launched. It needs to be named startup_background.png, and to be provided in 4 versions:
+The splash screen appears briefly when the app is launched. It needs to be named startup_background.png, and to be provided in 6 versions:
 * in directory drawable-port-nodpi: 320x480px
 * in directory drawable-normal-port-nodpi: 480x800px
 * in directory drawable-large-port-nodpi: 600x976px
