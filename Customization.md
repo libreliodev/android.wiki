@@ -18,6 +18,7 @@ The app launcher icon needs be named ic_launcher.png and to be provided in 5 dif
 * drawable-hdpi - 72 x 72px
 * drawable-xhdpi - 96 x 96px
 * drawable-xxhdpi - 144 x 144px
+* drawable-xxxhdpi - 192 x 192px
 * in directory google-play: 512x512px
 
 #### Splash screen
