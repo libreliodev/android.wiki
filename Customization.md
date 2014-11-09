@@ -11,7 +11,7 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 * drawable-port-nodpi: graphic elements for other screens in portrait mode
 * drawable-land-nodpi: graphic elements for other screens in in landscape mode
 
-We also use a directory called `google-play` for elements for upload to the Google Play Store.
+We also use a directory called `google-play` for elements required when uploading to the Google Play Store.
 
 #### Launcher Icon
 The app launcher icon needs be named ic_launcher.png and to be provided in 5 different sizes:
