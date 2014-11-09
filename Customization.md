@@ -1,8 +1,8 @@
-### Renaming the app
+### Customizing the app
 
 In `main/build.gradle`:
 
-1. Replace `applicationId` with your package name.
+Replace `applicationId` with your package name.
 
 In `main/src/main/res/values/application_.xml`
 
