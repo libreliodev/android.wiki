@@ -3,9 +3,9 @@
 
 Customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
 
-### Building the app in Android Studio
+### Building in Android Studio
 
-### Building the app on the command line with Gradle
+### Building with Gradle on the command line
 
 ./gradlew assembleMagazinesMagazineRelease
 
