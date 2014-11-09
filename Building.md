@@ -9,4 +9,6 @@ Customize the app by following the instructions at https://github.com/libreliode
 
 ./gradlew assembleMagazinesMagazineRelease
 
+The APK will be in `main/build/outputs/apk/`
+
 //FIXME add signing instructions
