@@ -1,3 +1,9 @@
+First, customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
+
+### Building the app in Android Studio
+
+### Building the app on the command line with Gradle
+
 ### Building the app in Eclipse
 #### 1- Replace the following elements:
 *  assets directory
