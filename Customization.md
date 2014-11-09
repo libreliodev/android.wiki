@@ -1,3 +1,13 @@
+### Renaming the app
+
+In `main/build.gradle`:
+
+1. Replace `applicationId` with your package name.
+
+In `main/src/main/res/values/application_.xml`
+
+Update `app_name` and any other relevant settings.
+
 ### Preparing the assets for customization
 General design guidelines are given on the [Android website](http://developer.android.com/design/style/iconography.html). 
 
