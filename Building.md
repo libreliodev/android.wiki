@@ -1,8 +1,15 @@
+*** CURRENTLY BEING UPDATED FOR GRADLE ***
+
+
 First, customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
 
 ### Building the app in Android Studio
 
 ### Building the app on the command line with Gradle
+
+./gradlew assembleMagazinesMagazineRelease
+
+//FIXME add signing instructions
 
 ### Building the app in Eclipse
 #### 1- Replace the following elements:
