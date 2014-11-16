@@ -1,12 +1,17 @@
 ### Customizing the app
 
-In `main/build.gradle`:
+1. In `main/build.gradle`:
 
 Replace `applicationId` with your package name.
 
-In `main/src/main/res/values/application_.xml`
+2. In `main/src/main/res/values/application_.xml`
 
 Update `app_name` and any other relevant settings.
+
+3. Define your tabs displayed at the root level of the app in Tabs.plist. You can add as many tabs as you want in the app, by adding items in the root array of this plist, for example
+ - `Magazines.plist?waupdate=30`:  displays the magazines grid view 
+ - `file://localhost/`: displays the list of downloaded magazines
+ - `http://www.mysite.com`: displays mysite.com
 
 ### Preparing the assets for customization
 General design guidelines are given on the [Android website](http://developer.android.com/design/style/iconography.html). 
