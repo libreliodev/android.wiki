@@ -1,11 +1,8 @@
-*** CURRENTLY BEING UPDATED FOR GRADLE ***
+1. Clone the sourcecode.
 
-
-Customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
+2. Customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
 
 ### Building in Android Studio
-
-Clone the sourcecode.
 
 File > Import Project... > Select "/nomad-android/settings.gradle"
 
