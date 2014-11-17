@@ -8,15 +8,12 @@ Alternatively, you can automate this process by using one of AWS SDKs, for examp
 
 ### Declaration
 
-In [iTunes Connect](https://itunesconnect.apple.com/), enter a new "Consumable" in App purchase .
+In [Google Play](https://play.google.com/apps/publish), enter a new In App product, of type "Managed" .
 
 The product id should be entered under the form:
 
-    com.[Company].[App].[Issue] 
+    [Issue] 
     
 for example 
 
-    com.niveales.grandsreportages.grandsreportages_352
-
-
- 
+    grandsreportages_352
