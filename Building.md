@@ -4,6 +4,8 @@
 
 ### Building in Android Studio
 
+_**Please note that you will need a recent version of Android Studio such as 1.0 RC2 or newer.**_
+
 File > Import Project... > Select "/nomad-android/settings.gradle"
 
 Click the green Run button
