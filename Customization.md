@@ -20,18 +20,16 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 * drawable-xlarge-port-nodpi: elements for screens larger than 960dp x720dp in portrait mode
 * drawable-xlarge-land-nodpi: elements for screens larger than 960dp x720dp in landscape mode
 * drawable-port-nodpi: graphic elements for other screens in portrait mode
-* drawable-land-nodpi: graphic elements for other screens in in landscape mode
+* drawable-land-nodpi: graphic elements for other screens in landscape mode
 
 We also use a directory called `google-play` for elements required when uploading to the Google Play Store.
 
 #### Launcher Icon
-The app launcher icon needs be named ic_launcher.png and to be provided in 5 different sizes:
-* drawable-mdpi - 48 x 48px
-* drawable-hdpi - 72 x 72px
-* drawable-xhdpi - 96 x 96px
-* drawable-xxhdpi - 144 x 144px
-* drawable-xxxhdpi - 192 x 192px
-* for upload to Google Play Store: 512x512px
+The launcher icon should be created using the Android Asset Studio at http://romannurik.github.io/AndroidAssetStudio/icons-launcher.html#foreground.type=image&foreground.space.trim=1&foreground.space.pad=0&foreColor=607d8b%2C0&crop=0&backgroundShape=none&backColor=ffffff%2C100&effects=none
+
+Download the zip file and copy the contents into the `res` folder
+
+Also, generate a 512x512px image for the Google Play Store listing by clicking the "Generate Web Icon" button
 
 #### Splash screen
 The splash screen appears briefly when the app is launched. It needs to be named startup_background.png, and to be provided in 6 versions:
@@ -43,7 +41,7 @@ The splash screen appears briefly when the app is launched. It needs to be named
 * in directory drawable-xlarge-land-nodpi: 1280x752px
 
 #### Grid background
-The  grid background needs to be named magazines_background.png and to be provided in 8 versions:
+The grid background needs to be named magazines_background.png and to be provided in 8 versions:
 * in directory drawable-port-nodpi: 320x480px
 * in directory drawable-land-nodpi: 480x320px
 * in directory drawable-normal-port-nodpi: 480x800px
