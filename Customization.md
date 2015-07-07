@@ -25,9 +25,9 @@ On Android, unlike on iOS, graphic files with different sizes should have the sa
 We also use a directory called `google-play` for elements required when uploading to the Google Play Store.
 
 #### Launcher Icon
-The launcher icon should be created using the Android Asset Studio at http://romannurik.github.io/AndroidAssetStudio/icons-launcher.html#foreground.type=image&foreground.space.trim=1&foreground.space.pad=0&foreColor=607d8b%2C0&crop=0&backgroundShape=none&backColor=ffffff%2C100&effects=none
+The launcher icon should be created using the Android Asset Studio at http://romannurik.github.io/AndroidAssetStudio/icons-launcher.html
 
-Download the zip file and copy the contents into the `res` folder
+Download the zip file and replace the current launcher icon in the `main/src/main/res/mipmap-*` folders
 
 Also, generate a 512x512px image for the Google Play Store listing by clicking the "Generate Web Icon" button
 
@@ -51,4 +51,4 @@ The grid background needs to be named magazines_background.png and to be provide
 * in directory drawable-xlarge-port-nodpi: 800x1232px
 * in directory drawable-xlarge-land-nodpi: 1280x752px
 
-It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible. 
+It is advised to use a dark background, otherwise the title and subtitle of the magazines (in white color) will not be visible (although this can be customized in colors.xml).
