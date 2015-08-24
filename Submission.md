@@ -1,6 +1,6 @@
 ### Creating a new app
 #### Generation of certificate
-* In Terminal, as instructed [here](http://developer.android.com/tools/publishing/app-signing.html)type 
+* In Terminal, as instructed [here](http://developer.android.com/tools/publishing/app-signing.html) type: 
 ```
 keytool -genkey -v -keystore my-release-key.keystore -alias aliasname -keyalg RSA -keysize 2048 -validity 10000
 ```
