@@ -1,9 +1,10 @@
 * [Home](https://github.com/libreliodev/android/wiki)
-* [Enrollment](https://github.com/libreliodev/android/wiki/Enrollment)
-* [Customization](https://github.com/libreliodev/android/wiki/Customization)
-* [Building](https://github.com/libreliodev/android/wiki/Building)
-* [Submission](https://github.com/libreliodev/android/wiki/Submission)
-* [Enhancement](https://github.com/libreliodev/android/wiki/Enhancement)
-* [Upload](https://github.com/libreliodev/android/wiki/Upload)
-* [Interstitial](https://github.com/libreliodev/android/wiki/Interstitial)
-* [Tracking](https://github.com/libreliodev/android/wiki/Tracking)
+* Deployment
+ * [Enrollment](https://github.com/libreliodev/android/wiki/Enrollment)
+ * [Customization](https://github.com/libreliodev/android/wiki/Customization)
+ * [Building](https://github.com/libreliodev/android/wiki/Building)
+ * [Submission](https://github.com/libreliodev/android/wiki/Submission)
+ * [Enhancement](https://github.com/libreliodev/android/wiki/Enhancement)
+* Management
+ * [Upload](https://github.com/libreliodev/android/wiki/Upload)
+ * [Tracking](https://github.com/libreliodev/android/wiki/Tracking)
