@@ -1,12 +1,12 @@
 ### Creating a new app
 #### Generation of certificate
-* In Terminal, as instructed [here]((cf http://developer.android.com/tools/publishing/app-signing.html)type 
+* In Terminal, as instructed [here](http://developer.android.com/tools/publishing/app-signing.html)type 
 ```
 keytool -genkey -v -keystore my-release-key.keystore -alias aliasname -keyalg RSA -keysize 2048 -validity 10000
 ```
 * In Google Play, go to the Services & APIs section of the app, and download the `Base64-encoded RSA public key`
 
-* la mettre dans un fichier com.[editeur].[app].gkey, et uploader ce fichier dans le S3 dans APP_/CERTIFICATES
+* Name this file com.[publisher].[app]_.gkey, upload it to the S3 server in APP_/CERTIFICATES
 
 #### Submission to Google Play
 The process is quite simple. Just click on "+ Add new application" in [Google Play](https://play.google.com/apps/publish), and select "Prepare Store Listing". Then follow the instructions.
