@@ -6,7 +6,7 @@ keytool -genkey -v -keystore my-release-key.keystore -alias aliasname -keyalg RS
 ```
 * In Google Play, go to the Services & APIs section of the app, and download the `Base64-encoded RSA public key`
 
-* Name this file `com.[publisher].[app]_.gkey`, upload it to the S3 server in APP_/CERTIFICATES
+* Name this file `com.[client].[app]_.gkey`, upload it to the S3 server in APP_/CERTIFICATES
 
 #### Submission to Google Play
 The process is quite simple. Just click on "+ Add new application" in [Google Play](https://play.google.com/apps/publish), and select "Prepare Store Listing". Then follow the instructions.
