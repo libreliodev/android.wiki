@@ -1,8 +1,8 @@
-1. Clone the sourcecode:
+1- Clone the sourcecode:
 
 `git clone git@github.com:libreliodev/android.git`
 
-2. Customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
+2- Customize the app by following the instructions at https://github.com/libreliodev/android/wiki/Customization
 
 ### Building in Android Studio
 
