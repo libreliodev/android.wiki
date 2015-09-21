@@ -7,7 +7,7 @@
 keytool -genkey -v -keystore my-release-key.keystore -alias aliasname -keyalg RSA -keysize 2048 -validity 10000
 ```
 
-#### Google Play Certificate
+##### Google Play Certificate
 * In Google Play, go to the Services & APIs section of the app, and copy and paste the content of the `Base64-encoded RSA public key` and save it to a named `com.[client].[app]_.gkey`.
 
 * Upload it to the S3 server in APP_/CERTIFICATES
