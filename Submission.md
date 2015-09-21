@@ -4,8 +4,9 @@
 ##### Publisher certificate
 * In Terminal, as instructed [here](http://developer.android.com/tools/publishing/app-signing.html) type: 
 ```
-keytool -genkey -v -keystore my-release-key.keystore -alias aliasname -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkey -v -keystore [client].keystore -alias [client] -keyalg RSA -keysize 2048 -validity 10000
 ```
+It should ask you a password. Please keep the password carefully.
 
 ##### Google Play Certificate
 * In Google Play, go to the Services & APIs section of the app, and copy and paste the content of the `Base64-encoded RSA public key` and save it to a named `com.[client].[app]_.gkey`.
