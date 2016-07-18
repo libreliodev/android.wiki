@@ -7,7 +7,6 @@ Here are some examples of apps powered by Librelio:
 * [Actives](https://play.google.com/store/apps/details?id=com.sopreda2.actives)
 * [SUP](https://play.google.com/store/apps/details?id=com.niveales.sup)
 * [Grimper](https://play.google.com/store/apps/details?id=com.niveales.grimper)
-* [Eco des Pays de Savoie](https://play.google.com/store/apps/details?id=com.sopreda2.eco74)
 * [Wider](https://play.google.com/store/apps/details?id=com.niveales.wider)
 
 
