@@ -27,10 +27,10 @@ The APK will be in `main/build/outputs/apk/`
 ### Compatibility
 This building configuration has been tested With:
 
--Android Studio 2.2.3
+-Android Studio version: 2.2.3
 
--Gradle 2.14.1
+-Gradle version: 2.14.1
 
 -API 23
 
--Build Tools version 23.0.2
+-Build Tools version: 23.0.2
