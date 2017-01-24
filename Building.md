@@ -6,7 +6,9 @@
 
 ### Building in Android Studio
 
-File > Import Project... > Select "/android/settings.gradle"
+1- File > Import Project... > Select "/android/settings.gradle"
+
+2- In the "main/src/script/custom.gradle" file change "com.editor.project" by your project name.
 
 Click the green Run button
 
